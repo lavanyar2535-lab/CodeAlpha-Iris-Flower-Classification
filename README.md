@@ -178,22 +178,18 @@ Run all cells.
 
 ---
 
-# 👩‍💻 Author
+## 👩‍💻 Author
 
 **Lavanya R**
 
-B.E Computer Science & Engineering
+🎓 B.E. Computer Science & Engineering  
+🏫 Velammal Institute of Technology  
 
-Velammal Institute of Technology
-
-GitHub
-
+🔗 **GitHub:**  
 https://github.com/lavanyar2535-lab
 
-LinkedIn
-
-(Add your LinkedIn profile here)
-
+💼 **LinkedIn:**  
+https://www.linkedin.com/in/lavanya-r-957b6139b
 ---
 
 # ⭐ If you like this project
